@@ -7,29 +7,80 @@ function App() {
   const [count, setCount] = useState(0)
 
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+  
+    <div className="Academic Timetable">
+     <center> <top><h1>Academic Timetable (EVEN SEM)</h1></top></center>
+    <table className="timetable">
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>1</th>
+            <th>2</th>
+            <th>3</th>
+            <th>4</th>
+            <th>5</th>
+            <th>6</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td className="day-cell">Mon</td>
+            <td>25EC2101E-L <br/> RoomNo-L303</td>
+            <td>25EC2101E-L <br/> RoomNo-L303</td>
+            <td>25SC1204E-S <br/> RoomNo-L303</td>
+            <td>25SC1204E-S <br/> RoomNo-L303</td>
+            <td>25CS1201E-S <br/> RoomNo-L303</td>
+            <td>25CS1201E-S <br/> RoomNo-L303</td>
+          </tr>
+          <tr>
+            <td className="day-cell">Tue</td>
+            <td>25MT1205E-L <br/> RoomNo-L303</td>
+            <td>25MT1205E-L <br/> RoomNo-L303</td>
+            <td>25SC1204E-S <br/> RoomNo-L303</td>
+            <td>25SC1204E-S <br/> RoomNo-L303</td>
+            <td>25CS1201E-S <br/> RoomNo-L303</td>
+            <td>25CS1201E-S <br/> RoomNo-L303</td>
+          </tr>
+          <tr>
+            <td className="day-cell">Wed</td>
+            <td>25SC1204E-L <br/> RoomNo-L303</td>
+            <td>25SC1204E-L <br/> RoomNo-L303</td>
+            <td>25EC2101E-S <br/> RoomNo-L303</td>
+            <td>25EC2101E-S <br/> RoomNo-L303</td>
+            <td>25UC1204E-P <br/> RoomNo-L303</td>
+            <td>25UC1204E-P <br/> RoomNo-L303</td>
+          </tr>
+          <tr>
+            <td className="day-cell">Thu</td>
+            <td>25SC1204E-P <br/> RoomNo-L303</td>
+            <td>25SC1204E-P <br/> RoomNo-L303</td>
+            <td>25EC2101E-S <br/> RoomNo-L303</td>
+            <td>25EC2101E-S <br/> RoomNo-L303</td>
+            <td>25UC1204E-P <br/> RoomNo-L303</td>
+            <td>25UC1204E-P <br/> RoomNo-L303</td>
+          </tr>
+          <tr>
+            <td className="day-cell">Fri</td>
+            <td>25MT1205E-P <br/> RoomNo-L303</td>
+            <td>25MT1205E-P <br/> RoomNo-L303</td>
+            <td>25CS1201E-P <br/> RoomNo-L303</td>
+            <td>25CS1201E-P <br/> RoomNo-L303</td>
+            <td>25SC1204E-S <br/> RoomNo-L303</td>
+            <td>25SC1204E-S <br/> RoomNo-L303</td>
+          </tr>
+          <tr>
+            <td className="day-cell">Sat</td>
+            <td>25MT1205E-P <br/> RoomNo-L303</td>
+            <td>25MT1205E-P <br/> RoomNo-L303</td>
+            <td>25CS1201E-P <br/> RoomNo-L303</td>
+            <td>25CS1201E-P <br/> RoomNo-L303</td>
+            <td>25SC1204E-S <br/> RoomNo-L303</td>
+            <td>25SC1204E-S <br/> RoomNo-L303</td>
+          </tr>
+        </tbody>
+      </table>
+    
+    </div>)
 }
 
 export default App
